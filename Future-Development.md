@@ -6,7 +6,7 @@
 Plan everything in advance. 
 
 ### Unity:
-* Do maximum in code and minimum in editor.
+* Do maximum in code and minimum in the editor.
 * Cinemachine: Code. 
 
 ### Story:
@@ -14,3 +14,8 @@ Plan everything in advance.
 * Generate a new scene on every play: stones, trees, bushes.
 * Play with colours.  
 * Introduce levels: Vincent can travel across levels.
+
+### Setup:
+* Multi-screen setup.
+* Various ideas for installation.
+* Real-time or pre-recorded?
