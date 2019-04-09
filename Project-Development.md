@@ -9,7 +9,7 @@
 ### Stage II: Trial-and-Error
 * Tutorials
 * Focus on making things done
-* Trying to understand what my artistic intention is
+* **Trying to understand my artistic intention**
 
 ### Stage III: 
 * Focus on coding
