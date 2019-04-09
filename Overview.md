@@ -1,6 +1,6 @@
 ### Overview:
 >The project explores the storytelling potential of Unity for artists
-and deals with the means of integrating its workflow with real-time projection-mapping software.
+and means of integrating Unity's workflow with real-time projection-mapping software.
 
 ***
 ### Starting Point:
