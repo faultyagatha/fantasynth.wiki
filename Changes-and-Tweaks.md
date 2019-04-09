@@ -1,9 +1,9 @@
-> As I was moving through these three stages of the project development, I made a number of adjustments along the way.
+> As I was moving through these three stages of project development, I made a number of adjustments along the way.
 
 ***
 ### Medium: Unity as procedural engine
 
-* I didn’t think about the artwork but about the medium. Moreover, about the medium not from the point of exploration but from the point of fascination and a new tool. 
+* I didn’t think about the artwork but about the medium. Moreover, about the medium not from the point of artistic exploration but from the point of being simply fascinated and having a new toy to play. 
 
 * Coding without realising the power of coding. 
 
