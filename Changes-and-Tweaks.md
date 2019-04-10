@@ -11,9 +11,7 @@
 
 ### Story and Aesthetics:
 
-* I was focused on my visual story: I started from myself, from what was interesting for me, and faced the problem of how to make my viewer interested. 
-
-* I started with a multilayered generic approach to knowledge and faced the problem of particulars: how to solve small problems and have an eye for details.
+* I started from myself, from what was interesting for me, and faced the problem of how to make my viewer interested. 
 
 * I was searching for the most important feature of my scene: **movement, flow**.
 
